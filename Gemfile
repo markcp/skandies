@@ -9,7 +9,7 @@ gem 'pg', '1.5.0'
 gem 'foundation-rails', '5.5.3.2'
 gem 'high_voltage', "3.1.2"
 gem 'simple_form', '5.0.3'
-gem 'wicked', "1.4.0"
+gem 'wicked', "1.1.0"
 gem 'jquery-ui-rails'
 gem 'rails4-autocomplete'
 gem 'foundation-icons-sass-rails', '~> 3.0.0'
