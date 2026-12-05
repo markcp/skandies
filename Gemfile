@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-ruby '4.0.9'
+ruby '4.0.10'
 
 gem 'rails', '8.1.4.1'
 gem 'bcrypt', '3.1.16'
@@ -51,7 +51,6 @@ group :doc do
 end
 
 group :production do
-  gem 'unicorn'
   gem 'rails_12factor'
 end
 
